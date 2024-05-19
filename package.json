@@ -3,12 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
+    "highlight.js": "^11.9.0",
     "html-to-image": "^1.11.11",
     "js-beautify": "^1.15.1",
     "next": "14.2.2",
